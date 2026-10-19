@@ -10,11 +10,9 @@ class Student
   Scanner sc = new Scanner(System.in);
   System.out.println("Enter student's name :");
   name = sc.nextLine();
-  System.out.println("Enter number of subjects :");
-  int n = sc.nextInt();
-  int overall=n*100;
+  int overall=600;
   System.out.println("Enter subject marks :");
-  for(int i=0;i<n;i++)
+  for(int i=0;i<6;i++)
   {
    marks[i]=sc.nextInt();
    total = total+marks[i];
@@ -22,7 +20,7 @@ class Student
   double k=(double)total/overall;
   p=k*100.00;
   System.out.println("Student marks are :");
-  for(int i=0;i<n;i++)
+  for(int i=0;i<6;i++)
   {
    System.out.println((i+1)+"."+marks[i]);
   }
